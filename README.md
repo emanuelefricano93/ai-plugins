@@ -14,7 +14,7 @@ In Claude Code, add the marketplace once:
 
 Then install the plugins you want:
 
-    claude plugin install comprendum@emanuelefricano
+    claude plugin install comprendum@emanuelefricano93
 
 Each plugin has its own repository, with its documentation and requirements.
 
