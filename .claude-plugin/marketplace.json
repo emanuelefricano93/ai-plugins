@@ -1,0 +1,14 @@
+{
+  "name": "emanuelefricano",
+  "description": "Plugins for AI coding assistants",
+  "owner": { "name": "emanuelefricano" },
+  "plugins": [
+    {
+      "name": "comprendum",
+      "source": { "source": "github", "repo": "emanuelefricano93/comprendum" },
+      "description": "Do you really understand what you just discussed? Find out with a quiz on your chat, or on any topic.",
+      "homepage": "https://github.com/emanuelefricano93/comprendum",
+      "license": "MIT"
+    }
+  ]
+}
