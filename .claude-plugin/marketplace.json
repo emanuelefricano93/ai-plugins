@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "comprendum",
-      "source": { "source": "github", "repo": "emanuelefricano93/comprendum" },
+      "source": { "source": "url", "url": "https://github.com/emanuelefricano93/comprendum.git" },
       "description": "Do you really understand what you just discussed? Find out with a quiz on your chat, or on any topic.",
       "homepage": "https://github.com/emanuelefricano93/comprendum",
       "license": "MIT"
